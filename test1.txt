@@ -1,0 +1,10 @@
+public class LexerGlueTest {
+    public static void main(string[] args) {
+        intx=10;        
+        y=x+++5;        
+        z=y>>>2;       
+        flag=true&&false||!true;  
+        res=(x<=y)?x>>1:x<<2;      
+        check=val==null?0:val.hashCode();
+    }
+}
